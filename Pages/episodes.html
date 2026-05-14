@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Episodios de Herencia Danzonera con videos de YouTube, notas y transcripciones.">
+  <meta name="theme-color" content="#6d002b">
+  <title>Episodios | Herencia Danzonera</title>
+  <link rel="icon" href="../photos/Assets/Logo.png">
+  <link rel="stylesheet" href="../Styles.css">
+</head>
+<body data-page="episode" data-root="../">
+  <header class="site-header">
+    <div class="header-stripe" aria-hidden="true"></div>
+    <nav class="navbar" aria-label="Navegación principal">
+      <a class="brand" href="../Index.html" aria-label="Herencia Danzonera inicio">
+        <img src="../photos/Assets/Logo.png" alt="Herencia Danzonera">
+        <span>
+          <strong>Herencia Danzonera</strong>
+          <small>Aquí y ahora</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">
+        <span class="sr-only">Abrir menú</span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links" id="primary-menu">
+        <a href="../Index.html">Inicio</a>
+        <a href="../Blog.html">Blog</a>
+        <a href="episodes.html" aria-current="page">Episodios</a>
+        <a href="../Index.html#eventos">Eventos</a>
+        <a href="../Index.html#contacto">Contacto</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-title section-shell" id="episodeIntro">
+      <p class="eyebrow">Episodios</p>
+      <h1>Videos, entrevistas y transcripciones</h1>
+      <p>Las entradas de video se pueden consultar como páginas individuales para compartirlas con contexto completo.</p>
+    </section>
+
+    <section class="episode-detail section-shell" id="episodeDetail"></section>
+
+    <section class="section-shell content-section" id="episodeArchive">
+      <div class="section-heading">
+        <p class="eyebrow">Archivo</p>
+        <h2>Todos los episodios</h2>
+      </div>
+      <div class="episode-grid" id="episodeList"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-shell footer-grid">
+      <p>Herencia Danzonera</p>
+      <p>Crónicas, eventos y memoria del danzón poblano.</p>
+      <p>&copy; <span data-year></span> herenciadanzonera.com</p>
+    </div>
+  </footer>
+
+  <script src="../Scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Blog de Herencia Danzonera con crónicas, eventos, fotografías y episodios con video.">
+  <meta name="theme-color" content="#6d002b">
+  <title>Blog | Herencia Danzonera</title>
+  <link rel="icon" href="photos/Assets/Logo.png">
+  <link rel="stylesheet" href="Styles.css">
+</head>
+<body data-page="blog" data-root="">
+  <header class="site-header">
+    <div class="header-stripe" aria-hidden="true"></div>
+    <nav class="navbar" aria-label="Navegación principal">
+      <a class="brand" href="Index.html" aria-label="Herencia Danzonera inicio">
+        <img src="photos/Assets/Logo.png" alt="Herencia Danzonera">
+        <span>
+          <strong>Herencia Danzonera</strong>
+          <small>Aquí y ahora</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">
+        <span class="sr-only">Abrir menú</span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links" id="primary-menu">
+        <a href="Index.html">Inicio</a>
+        <a href="Blog.html" aria-current="page">Blog</a>
+        <a href="Pages/episodes.html">Episodios</a>
+        <a href="#eventos-blog">Eventos</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-title section-shell">
+      <p class="eyebrow">Blog</p>
+      <h1>Crónicas, anuncios y memoria visual</h1>
+      <p>Un espacio para reunir publicaciones breves, galerías de eventos, programas especiales y entrevistas con quienes mantienen viva la tradición.</p>
+    </section>
+
+    <section class="section-shell content-section">
+      <div class="filter-row" role="group" aria-label="Filtrar publicaciones">
+        <button class="filter-button is-active" type="button" data-filter="all">Todo</button>
+        <button class="filter-button" type="button" data-filter="cronica">Crónicas</button>
+        <button class="filter-button" type="button" data-filter="evento">Eventos</button>
+        <button class="filter-button" type="button" data-filter="video">Videos</button>
+        <button class="filter-button" type="button" data-filter="foto">Fotos</button>
+      </div>
+      <div class="post-grid post-grid-large" id="blogGrid"></div>
+    </section>
+
+    <section class="section-shell content-section" id="eventos-blog">
+      <div class="section-heading">
+        <p class="eyebrow">Eventos</p>
+        <h2>Agenda y archivo</h2>
+      </div>
+      <div class="event-grid" id="blogEvents"></div>
+    </section>
+
+    <section class="video-library">
+      <div class="section-shell">
+        <div class="section-heading">
+          <p class="eyebrow">Videoteca</p>
+          <h2>Episodios con transcripción</h2>
+          <a href="Pages/episodes.html">Ver páginas individuales</a>
+        </div>
+        <div class="episode-grid" id="blogEpisodes"></div>
+      </div>
+    </section>
+
+    <section class="contact-band" id="contacto">
+      <div class="section-shell contact-grid">
+        <div>
+          <p class="eyebrow">Colabora</p>
+          <h2>Envía una crónica, cartel o fotografía para el archivo.</h2>
+        </div>
+        <div class="contact-actions">
+          <a class="button button-primary" href="mailto:contacto@herenciadanzonera.com">Enviar material</a>
+          <a class="button button-secondary" href="https://www.facebook.com/HerenciaDanzonera" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="videoModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel" role="document">
+      <button class="modal-close" type="button" data-close-modal aria-label="Cerrar video">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="section-shell footer-grid">
+      <p>Herencia Danzonera</p>
+      <p>Crónicas, eventos y memoria del danzón poblano.</p>
+      <p>&copy; <span data-year></span> herenciadanzonera.com</p>
+    </div>
+  </footer>
+
+  <script src="Scripts.js"></script>
+</body>
+</html>
